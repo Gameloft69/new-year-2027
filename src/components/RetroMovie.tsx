@@ -10,7 +10,7 @@ export function RetroMovie() {
 
       <div className="relative w-full rounded-xl overflow-hidden bg-black border border-white/10 shadow-inner">
         <video
-          src="/video/mult.mp4"
+          src="video/mult.mp4"
           controls
           playsInline
           preload="metadata"
